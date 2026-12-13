@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TodoPadelSN</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 44 44%27%3E%3Ccircle cx=%2722%27 cy=%2722%27 r=%2720%27 fill=%27%23d9f23c%27/%3E%3Cpath d=%27M5 12C15 17 15 27 5 32M39 12C29 17 29 27 39 32%27 fill=%27none%27 stroke=%27%230f1b2d%27 stroke-width=%273%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
 <meta name="description" content="Palas de pádel originales con envío a domicilio en San Nicolás, Rosario y toda Argentina. Precios en pesos, aduana incluida en el total y pedido por WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f6f8fb,#0b1424);--card:light-dark(#fff,#13203a);--ink:light-dark(#0e1a2e,#eef3fb);--mute:light-dark(#4a5a72,#a9b7cc);--court:#1d5bd8;--deep:#0b2a6b;--ball:#d9f23c;--line:light-dark(#dde4ee,#243556)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -25,8 +26,14 @@ a{color:inherit}
 <style>
 .top{background:var(--deep);color:#fff}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
-.logo{font-family:"Barlow Condensed";font-weight:700;font-size:24px;letter-spacing:.02em}
-.logo span{color:var(--ball)}
+.logo,.mark{display:flex;align-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1}
+.logo{font-size:30px;color:#fff;text-decoration:none}
+.logo .ball,.hero .mark .ball{max-height:none;flex:none;width:.68em;height:.68em;margin:.12em .03em 0 .05em}
+.logo .sn,.mark .sn{margin-left:.15em;background:var(--ball);color:#0e1a2e;border-radius:.12em;padding:.02em .16em .06em;font-size:.76em}
+.brandart{position:relative;width:100%;max-width:440px;aspect-ratio:320/170;margin-inline:auto;background:#0f1b2d;border-radius:18px}
+.hero .brandart svg.court{position:absolute;inset:6% 4%;width:92%;height:88%;max-height:none}
+.hero .brandart .mark{position:absolute;inset:0;justify-content:center;color:#fff;font-size:clamp(40px,7vw,62px);text-shadow:0 2px 10px rgba(11,22,38,.9)}
+.hero .brandart .mark .sn{text-shadow:none}
 .hero{background:var(--court);color:#fff;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center;padding-block:44px}
 .hero h1{font-size:clamp(36px,6vw,54px)}
@@ -37,7 +44,7 @@ a{color:inherit}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px}.hero svg{max-height:200px}}
 </style>
 <header class="top"><div class="wrap">
-  <div class="logo">TodoPadel<span>SN</span></div>
+  <a class="logo" href="#" aria-label="TodoPadel SN, inicio">t<svg class="ball" width="20" height="20" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#d9f23c"/><path d="M5 12C15 17 15 27 5 32M39 12C29 17 29 27 39 32" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>dopadel<span class="sn">SN</span></a>
   <a class="wa" id="waTop" href="https://wa.me/34621330745">Escribinos por WhatsApp</a>
 </div></header>
 
@@ -48,25 +55,10 @@ a{color:inherit}
     <ul class="perks"><li>Producto original y nuevo</li><li>Envío DHL Express puerta a puerta</li><li>Pagás en pesos</li><li>Atención en San Nicolás</li></ul>
     <a class="wa" href="#catalogo">Ver las palas</a>
   </div>
-  <svg viewBox="0 0 400 300" role="img" aria-label="Pala de pádel sobre la pista">
-    <rect x="20" y="30" width="360" height="240" rx="6" fill="#174cb8" stroke="#fff" stroke-width="3"/>
-    <line x1="200" y1="30" x2="200" y2="270" stroke="#fff" stroke-width="3"/>
-    <line x1="80" y1="30" x2="80" y2="270" stroke="#fff" stroke-width="2" opacity=".7"/>
-    <line x1="320" y1="30" x2="320" y2="270" stroke="#fff" stroke-width="2" opacity=".7"/>
-    <line x1="80" y1="150" x2="320" y2="150" stroke="#fff" stroke-width="2" opacity=".7"/>
-    <g transform="rotate(-22 210 150)">
-      <path d="M210 40c58 0 84 40 84 92 0 50-36 82-84 82s-84-32-84-82c0-52 26-92 84-92z" fill="#0e1a2e" stroke="#d9f23c" stroke-width="4"/>
-      <g fill="#fff" opacity=".85">
-        <circle cx="180" cy="100" r="5"/><circle cx="200" cy="100" r="5"/><circle cx="220" cy="100" r="5"/><circle cx="240" cy="100" r="5"/>
-        <circle cx="170" cy="122" r="5"/><circle cx="190" cy="122" r="5"/><circle cx="210" cy="122" r="5"/><circle cx="230" cy="122" r="5"/><circle cx="250" cy="122" r="5"/>
-        <circle cx="170" cy="144" r="5"/><circle cx="190" cy="144" r="5"/><circle cx="210" cy="144" r="5"/><circle cx="230" cy="144" r="5"/><circle cx="250" cy="144" r="5"/>
-        <circle cx="180" cy="166" r="5"/><circle cx="200" cy="166" r="5"/><circle cx="220" cy="166" r="5"/><circle cx="240" cy="166" r="5"/>
-      </g>
-      <rect x="198" y="212" width="24" height="70" rx="8" fill="#0e1a2e" stroke="#d9f23c" stroke-width="3"/>
-    </g>
-    <circle cx="318" cy="72" r="20" fill="#d9f23c"/>
-    <path d="M300 64c12 4 24 4 36 0M300 80c12-4 24-4 36 0" stroke="#fff" stroke-width="3" fill="none"/>
-  </svg>
+  <div class="brandart" role="img" aria-label="Logo TodoPadel SN sobre una pista de pádel">
+    <svg class="court" viewBox="0 0 320 170" preserveAspectRatio="none" aria-hidden="true"><path d="M70 14 L250 14 L314 160 L6 160 Z" fill="#14305e" stroke="#d9f23c" stroke-width="3" stroke-opacity=".8"/><line x1="38" y1="87" x2="282" y2="87" stroke="#fff" stroke-width="3" opacity=".9"/><g stroke="#fff" stroke-width="2" opacity=".5"><line x1="56" y1="46" x2="264" y2="46"/><line x1="24" y1="128" x2="296" y2="128"/><line x1="160" y1="46" x2="160" y2="128"/></g></svg>
+    <div class="mark" aria-hidden="true">t<svg class="ball" width="40" height="40" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#d9f23c"/><path d="M5 12C15 17 15 27 5 32M39 12C29 17 29 27 39 32" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>dopadel<span class="sn">SN</span></div>
+  </div>
 </div></section>
 
 <style>
