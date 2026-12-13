@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TodoPadelSN</title>
+<meta name="description" content="Palas de pádel originales con envío a domicilio en San Nicolás, Rosario y toda Argentina. Precios en pesos, aduana incluida en el total y pedido por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f8fb,#0b1424);--card:light-dark(#fff,#13203a);--ink:light-dark(#0e1a2e,#eef3fb);--mute:light-dark(#4a5a72,#a9b7cc);--court:#1d5bd8;--deep:#0b2a6b;--ball:#d9f23c;--line:light-dark(#dde4ee,#243556)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+.wa{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;background:var(--ball);color:#0e1a2e;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.wa:focus-visible,button:focus-visible{outline:3px solid var(--ball);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--deep);color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
+.logo{font-family:"Barlow Condensed";font-weight:700;font-size:24px;letter-spacing:.02em}
+.logo span{color:var(--ball)}
+.hero{background:var(--court);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center;padding-block:44px}
+.hero h1{font-size:clamp(36px,6vw,54px)}
+.hero p{font-size:18px;max-width:34em;color:#e4ecff}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;padding:0;list-style:none}
+.perks li{background:rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;font-size:15px}
+.hero svg{width:100%;height:auto;max-height:340px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px}.hero svg{max-height:200px}}
+</style>
+<header class="top"><div class="wrap">
+  <div class="logo">TodoPadel<span>SN</span></div>
+  <a class="wa" id="waTop" href="https://wa.me/34621330745">Escribinos por WhatsApp</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Palas originales de las mejores marcas, directo a tu casa</h1>
+    <p>Elegís tu pala, nos escribís por WhatsApp y te llega con DHL a San Nicolás, Rosario o cualquier punto del país. Precios en pesos.</p>
+    <ul class="perks"><li>Producto original y nuevo</li><li>Envío DHL Express puerta a puerta</li><li>Pagás en pesos</li><li>Atención en San Nicolás</li></ul>
+    <a class="wa" href="#catalogo">Ver las palas</a>
+  </div>
+  <svg viewBox="0 0 400 300" role="img" aria-label="Pala de pádel sobre la pista">
+    <rect x="20" y="30" width="360" height="240" rx="6" fill="#174cb8" stroke="#fff" stroke-width="3"/>
+    <line x1="200" y1="30" x2="200" y2="270" stroke="#fff" stroke-width="3"/>
+    <line x1="80" y1="30" x2="80" y2="270" stroke="#fff" stroke-width="2" opacity=".7"/>
+    <line x1="320" y1="30" x2="320" y2="270" stroke="#fff" stroke-width="2" opacity=".7"/>
+    <line x1="80" y1="150" x2="320" y2="150" stroke="#fff" stroke-width="2" opacity=".7"/>
+    <g transform="rotate(-22 210 150)">
+      <path d="M210 40c58 0 84 40 84 92 0 50-36 82-84 82s-84-32-84-82c0-52 26-92 84-92z" fill="#0e1a2e" stroke="#d9f23c" stroke-width="4"/>
+      <g fill="#fff" opacity=".85">
+        <circle cx="180" cy="100" r="5"/><circle cx="200" cy="100" r="5"/><circle cx="220" cy="100" r="5"/><circle cx="240" cy="100" r="5"/>
+        <circle cx="170" cy="122" r="5"/><circle cx="190" cy="122" r="5"/><circle cx="210" cy="122" r="5"/><circle cx="230" cy="122" r="5"/><circle cx="250" cy="122" r="5"/>
+        <circle cx="170" cy="144" r="5"/><circle cx="190" cy="144" r="5"/><circle cx="210" cy="144" r="5"/><circle cx="230" cy="144" r="5"/><circle cx="250" cy="144" r="5"/>
+        <circle cx="180" cy="166" r="5"/><circle cx="200" cy="166" r="5"/><circle cx="220" cy="166" r="5"/><circle cx="240" cy="166" r="5"/>
+      </g>
+      <rect x="198" y="212" width="24" height="70" rx="8" fill="#0e1a2e" stroke="#d9f23c" stroke-width="3"/>
+    </g>
+    <circle cx="318" cy="72" r="20" fill="#d9f23c"/>
+    <path d="M300 64c12 4 24 4 36 0M300 80c12-4 24-4 36 0" stroke="#fff" stroke-width="3" fill="none"/>
+  </svg>
+</div></section>
+
+<style>
+.cat{padding-block:40px}
+.cat h2{font-size:clamp(30px,4.5vw,42px)}
+.sub{color:var(--mute);margin:6px 0 18px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--court);border-color:var(--court);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pic{height:220px;display:grid;place-items:center;background:#fff}
+.pic svg{height:150px;width:auto}
+.pic img{height:210px;width:auto;max-width:100%;object-fit:contain}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.brand{font-size:14px;color:var(--mute)}
+.card h3{font-size:24px}
+.tag{align-self:flex-start;font-size:13px;padding:2px 10px;border-radius:999px;background:light-dark(#e8efff,#1d2f57);color:light-dark(#1d4fb8,#b9cdff)}
+.price{font-family:"Barlow Condensed";font-weight:700;font-size:32px;margin-top:6px;line-height:1}
+.price small{display:block;font:500 13px Barlow,sans-serif;color:var(--mute);margin-bottom:2px}
+.cust{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:8px;display:grid;grid-template-columns:1fr auto;gap:2px 8px}
+.cust b{color:var(--ink)}
+.card .wa{margin-top:auto;justify-content:center}
+.empty{color:var(--mute)}
+</style>
+<section class="cat" id="catalogo"><div class="wrap">
+  <h2>Catálogo</h2>
+  <p class="sub" id="upd">Cargando precios…</p>
+  <div class="bar" id="brands" aria-label="Filtrar por marca"></div>
+  <div class="bar" id="types" aria-label="Filtrar por tipo de juego"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.how{background:var(--deep);color:#fff;padding-block:44px}
+.how h2{font-size:clamp(30px,4.5vw,42px);margin-bottom:22px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;background:rgba(255,255,255,.08);border-radius:12px;padding:16px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ball);color:#0e1a2e;font-weight:700;margin-bottom:10px}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:#d6e2ff}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how"><div class="wrap">
+  <h2>Cómo comprar</h2>
+  <ol class="steps">
+    <li><b>Elegí tu pala</b><span>Tocá "Pedir por WhatsApp" en la que te guste.</span></li>
+    <li><b>Confirmamos y pagás</b><span>Te confirmamos stock y total. Pagás por transferencia a nuestro alias (mejor precio) o con tarjeta por Mercado Pago (+5%).</span></li>
+    <li><b>Despachamos</b><span>Se envía a tu nombre con DHL Express, puerta a puerta.</span></li>
+    <li><b>La recibís</b><span>DHL te manda un link para pagar el IVA de aduana y te la entrega.</span></li>
+  </ol>
+</div></section>
+
+<style>
+.faq{padding-block:40px}
+.faq h2{font-size:clamp(28px,4vw,38px);margin-bottom:14px}
+.faq dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin:0}
+.faq dt{font-weight:600}
+.faq dd{margin:2px 0 0;color:var(--mute)}
+@media(max-width:700px){.faq dl{grid-template-columns:minmax(0,1fr)}}
+.pay{grid-column:1/-1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.alias{font-size:18px;color:var(--court)}
+.copy{min-height:36px;margin-left:6px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding-block:22px;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+</style>
+<section class="faq"><div class="wrap">
+  <h2>Lo que tenés que saber</h2>
+  <dl>
+    <div class="pay"><dt>¿Cómo pago?</dt><dd><b>Por transferencia (recomendado, sin recargo):</b> al alias <b class="alias">todopadel.sn.ar</b> <button class="copy" id="copyAlias" type="button">Copiar alias</button><br><b>Con tarjeta o en cuotas (recargo del 5% sobre el precio de la pala):</b> por <a href="https://link.mercadopago.com.ar/todopadelsn">nuestro link de Mercado Pago</a> (link.mercadopago.com.ar/todopadelsn). El recargo cubre la comisión de Mercado Pago. El interés de las cuotas lo marca Mercado Pago y lo paga quien compra. Antes de pagar te confirmamos el total por WhatsApp.</dd></div>
+    <div><dt>¿Cuánto pago en total?</dt><dd>Dos pagos: el precio de la pala, que nos pagás a nosotros (envío incluido), y el IVA de aduana (21%), que pagás a DHL con un link antes de la entrega. En cada pala ves los dos importes y el total estimado. La aduana puede variar un poco según el tipo de cambio del día.</dd></div>
+    <div><dt>¿Qué necesito?</dt><dd>Tu DNI, CUIL o CUIT activo: DHL lo pide para la aduana.</dd></div>
+    <div><dt>¿Hay límites?</dt><dd>Hasta 3 unidades iguales por envío. El régimen de envíos personales sin aranceles cubre hasta 5 envíos al año por persona.</dd></div>
+    <div><dt>¿Los precios cambian?</dt><dd>Están en pesos y se revisan todas las semanas según el tipo de cambio. El precio final te lo confirmamos por WhatsApp.</dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <span>TodoPadelSN · Pedidos por WhatsApp: +34 621 33 07 45</span>
+  <a class="wa" id="waFoot" href="https://wa.me/34621330745">Escribinos</a>
+</div></footer>
+
+<script>
+{
+const WA='34621330745';
+const colors={Nox:'#d62828',Bullpadel:'#2b2d42',Adidas:'#111111',Head:'#1f4e9e',Babolat:'#0f7c6b'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ars=n=>'$'+Math.round(n).toLocaleString('es-AR');
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+document.getElementById('waTop').href=wa('Hola! Quiero consultar por una pala de pádel.');
+document.getElementById('waFoot').href=wa('Hola! Quiero consultar por una pala de pádel.');
+const cb=document.getElementById('copyAlias');cb.onclick=async()=>{try{await navigator.clipboard.writeText('todopadel.sn.ar');cb.textContent='¡Copiado!'}catch(e){cb.textContent='todopadel.sn.ar'}setTimeout(()=>cb.textContent='Copiar alias',2500)};
+const paddle=c=>`<svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 6c34 0 50 24 50 56 0 30-21 50-50 50S10 92 10 62C10 30 26 6 60 6z" fill="${c}" stroke="#d9f23c" stroke-width="3"/><g fill="#fff" opacity=".8">${[[44,40],[60,40],[76,40],[36,56],[52,56],[68,56],[84,56],[36,72],[52,72],[68,72],[84,72],[44,88],[60,88],[76,88]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.5"/>`).join('')}</g><rect x="52" y="110" width="16" height="80" rx="6" fill="${c}" stroke="#d9f23c" stroke-width="2"/></svg>`;
+let data=[],brand='Todas',type='Todos';
+const chips=(el,list,cur,set)=>{el.innerHTML=list.map(v=>`<button class="chip" aria-pressed="${v===cur}" data-v="${esc(v)}">${esc(v)}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(b){set(b.dataset.v);render();}}};
+function render(){
+  const bs=['Todas',...new Set(data.map(p=>p.brand))];
+  chips(document.getElementById('brands'),bs,brand,v=>brand=v);
+  chips(document.getElementById('types'),['Todos','Potencia','Control','Ligera'],type,v=>type=v);
+  const list=data.filter(p=>(brand==='Todas'||p.brand===brand)&&(type==='Todos'||p.type===type));
+  document.getElementById('grid').innerHTML=list.length?list.map(p=>{
+    const name=p.brand+' '+p.model;
+    const msg=`Hola! Quiero la pala ${name} (${ars(p.price)} + aduana aprox. ${ars(p.customs)}). ¿Está disponible?`;
+    return `<article class="card"><div class="pic">${p.img?`<img src="${esc(p.img)}" alt="${esc(name)}" loading="lazy">`:paddle(colors[p.brand]||'#333')}</div><div class="info"><span class="brand">${esc(p.brand)}${p.player?' · '+esc(p.player):''}</span><h3>${esc(p.model)}</h3><span class="tag">${esc(p.type)}</span><div class="price"><small>Total estimado puesto en tu casa</small>${ars(p.price+p.customs)}</div><div class="cust"><span>Nos pagás a nosotros</span><b>${ars(p.price)}</b><span>Pagás a DHL al recibir (IVA aduana, aprox.)</span><b>${ars(p.customs)}</b><span>Envío</span><b>Incluido</b><span>Total pagando con tarjeta (+5% recargo)</span><b>${ars(Math.round(p.price*1.05/1000)*1000+p.customs)}</b></div><a class="wa" href="${wa(msg)}">Pedir por WhatsApp</a></div></article>`}).join(''):'<p class="empty">No hay palas con ese filtro.</p>';
+}
+fetch('data.json').then(r=>r.json()).then(j=>{
+  data=j.products;
+  const d=new Date(j.updated+'T12:00:00');
+  document.getElementById('upd').textContent='Precios en pesos actualizados el '+d.toLocaleDateString('es-AR',{day:'numeric',month:'long',year:'numeric'})+'. Envío a domicilio con DHL Express. El total de cada pala ya incluye la aduana estimada. Mejor precio pagando por transferencia.';
+  render();
+}).catch(()=>{document.getElementById('upd').textContent='No se pudieron cargar los precios. Escribinos por WhatsApp.';});
+}
+</script>
+</body>
+</html>
