@@ -163,10 +163,10 @@ function render(){
   document.getElementById('grid').innerHTML=list.length?list.map(p=>{
     const name=p.brand+' '+p.model;
     const msg=`Hola! Quiero la pala ${name} (${ars(p.price)} + aduana aprox. ${ars(p.customs)}). ¿Está disponible?`;
-    return `<article class="card"><div class="pic">${p.img?`<img src="${esc(p.img)}" alt="${esc(name)}" loading="lazy">`:paddle(colors[p.brand]||'#333')}</div><div class="info"><span class="brand">${esc(p.brand)}${p.player?' · '+esc(p.player):''}</span><h3>${esc(p.model)}</h3><span class="tag">${esc(p.type)}</span><div class="price"><small>Total estimado puesto en tu casa</small>${ars(p.price+p.customs)}</div><div class="cust"><span>Nos pagás a nosotros</span><b>${ars(p.price)}</b><span>Pagás a DHL al recibir (IVA aduana, aprox.)</span><b>${ars(p.customs)}</b><span>Envío</span><b>Incluido</b><span>Total pagando con tarjeta (+5% recargo)</span><b>${ars(Math.round(p.price*1.05/1000)*1000+p.customs)}</b></div><a class="wa" href="${wa(msg)}">Pedir por WhatsApp</a></div></article>`}).join(''):'<p class="empty">No hay palas con ese filtro.</p>';
+    return `<article class="card"><div class="pic">${p.img?`<img src="${esc(p.img)}?v=${esc(window.imgV||'')}" alt="${esc(name)}" loading="lazy">`:paddle(colors[p.brand]||'#333')}</div><div class="info"><span class="brand">${esc(p.brand)}${p.player?' · '+esc(p.player):''}</span><h3>${esc(p.model)}</h3><span class="tag">${esc(p.type)}</span><div class="price"><small>Total estimado puesto en tu casa</small>${ars(p.price+p.customs)}</div><div class="cust"><span>Nos pagás a nosotros</span><b>${ars(p.price)}</b><span>Pagás a DHL al recibir (IVA aduana, aprox.)</span><b>${ars(p.customs)}</b><span>Envío</span><b>Incluido</b><span>Total pagando con tarjeta (+5% recargo)</span><b>${ars(Math.round(p.price*1.05/1000)*1000+p.customs)}</b></div><a class="wa" href="${wa(msg)}">Pedir por WhatsApp</a></div></article>`}).join(''):'<p class="empty">No hay palas con ese filtro.</p>';
 }
-fetch('data.json').then(r=>r.json()).then(j=>{
-  data=j.products;
+fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{
+  data=j.products;window.imgV=j.updated+'b';
   const d=new Date(j.updated+'T12:00:00');
   document.getElementById('upd').textContent='Precios en pesos actualizados el '+d.toLocaleDateString('es-AR',{day:'numeric',month:'long',year:'numeric'})+'. Envío a domicilio con DHL Express. El total de cada pala ya incluye la aduana estimada. Mejor precio pagando por transferencia.';
   render();
