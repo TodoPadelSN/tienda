@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-13",
-"dollar": 1650,
+"updated": "2026-12-14",
+"dollar": 1655,
 "products": [
 {
 "id": 1,
@@ -9,7 +9,7 @@
 "player": "Paquito Navarro",
 "type": "Potencia",
 "price": 410000,
-"customs": 57000,
+"customs": 58000,
 "ref": 0,
 "img": "img/1.webp"
 },
@@ -20,7 +20,7 @@
 "player": "",
 "type": "Control",
 "price": 435000,
-"customs": 62000,
+"customs": 63000,
 "ref": 0,
 "img": "img/3.webp"
 },
@@ -31,7 +31,7 @@
 "player": "",
 "type": "Potencia",
 "price": 435000,
-"customs": 62000,
+"customs": 63000,
 "ref": 0,
 "img": "img/2.webp"
 },
@@ -52,8 +52,8 @@
 "model": "Cross It Light Pro Edt 2026",
 "player": "Marta Ortega",
 "type": "Ligera",
-"price": 430000,
-"customs": 62000,
+"price": 425000,
+"customs": 63000,
 "ref": 0,
 "img": "img/4.webp"
 },
@@ -74,7 +74,7 @@
 "model": "AT10 Genius Attack 12K Alum Xtreme 2026",
 "player": "Agustín Tapia",
 "type": "Potencia",
-"price": 365000,
+"price": 360000,
 "customs": 51000,
 "ref": 0,
 "img": "img/6.webp"
@@ -86,7 +86,7 @@
 "player": "",
 "type": "Control",
 "price": 370000,
-"customs": 52000,
+"customs": 53000,
 "ref": 0,
 "img": "img/5.webp"
 },
@@ -97,7 +97,7 @@
 "player": "Miguel Lamperti",
 "type": "Control",
 "price": 335000,
-"customs": 46000,
+"customs": 47000,
 "ref": 0,
 "img": "img/7.webp"
 },
@@ -107,8 +107,8 @@
 "model": "EA10 Ventus Attack 12K Xtreme 2026",
 "player": "Edu Alonso",
 "type": "Potencia",
-"price": 330000,
-"customs": 46000,
+"price": 325000,
+"customs": 47000,
 "ref": 0,
 "img": "img/8.webp"
 },
@@ -119,7 +119,7 @@
 "player": "",
 "type": "Potencia",
 "price": 340000,
-"customs": 49000,
+"customs": 50000,
 "ref": 0,
 "img": "img/9.webp"
 },
@@ -129,7 +129,7 @@
 "model": "Equation Hard Advanced 2027",
 "player": "",
 "type": "Potencia",
-"price": 295000,
+"price": 290000,
 "customs": 39000,
 "ref": 0,
 "img": "img/18.webp"
@@ -152,7 +152,7 @@
 "player": "",
 "type": "Control",
 "price": 400000,
-"customs": 62000,
+"customs": 63000,
 "ref": 0,
 "img": "img/11.webp"
 },
@@ -166,6 +166,17 @@
 "customs": 58000,
 "ref": 0,
 "img": "img/20.webp"
+},
+{
+"id": 22,
+"brand": "Adidas",
+"model": "Match Light 3.5 2026",
+"player": "",
+"type": "Ligera",
+"price": 225000,
+"customs": 27000,
+"ref": 0,
+"img": "img/22.webp"
 },
 {
 "id": 12,
@@ -190,24 +201,13 @@
 "img": "img/21.webp"
 },
 {
-"id": 22,
-"brand": "Adidas",
-"model": "Match Light 3.5 2026",
-"player": "",
-"type": "Ligera",
-"price": 225000,
-"customs": 27000,
-"ref": 0,
-"img": "img/22.webp"
-},
-{
 "id": 23,
 "brand": "Adidas",
 "model": "Cross It Control 3.5 2026",
 "player": "",
 "type": "Control",
 "price": 380000,
-"customs": 59000,
+"customs": 60000,
 "ref": 0,
 "img": "img/23.webp"
 },
@@ -229,7 +229,7 @@
 "player": "Aranzazu Osoro",
 "type": "Control",
 "price": 305000,
-"customs": 45000,
+"customs": 46000,
 "ref": 0,
 "img": "img/14.webp"
 },
@@ -250,8 +250,8 @@
 "model": "AT10 Pro Cup Soft 2027",
 "player": "",
 "type": "Potencia",
-"price": 340000,
-"customs": 52000,
+"price": 335000,
+"customs": 53000,
 "ref": 0,
 "img": "img/26.webp"
 },
@@ -261,8 +261,8 @@
 "model": "AT10 Pro Cup Hard 2027",
 "player": "",
 "type": "Potencia",
-"price": 340000,
-"customs": 52000,
+"price": 335000,
+"customs": 53000,
 "ref": 0,
 "img": "img/27.webp"
 },
@@ -273,7 +273,7 @@
 "player": "Edu Alonso",
 "type": "Potencia",
 "price": 330000,
-"customs": 51000,
+"customs": 52000,
 "ref": 0,
 "img": "img/28.webp"
 },
@@ -283,8 +283,8 @@
 "model": "Equation Soft Advanced 2027",
 "player": "",
 "type": "Potencia",
-"price": 285000,
-"customs": 41000,
+"price": 280000,
+"customs": 42000,
 "ref": 0,
 "img": "img/29.webp"
 },
@@ -322,17 +322,6 @@
 "img": "img/32.webp"
 },
 {
-"id": 33,
-"brand": "Siux",
-"model": "Diablo Pro 2026 Azul Royal",
-"player": "Tino Libaak",
-"type": "Potencia",
-"price": 365000,
-"customs": 59000,
-"ref": 0,
-"img": "img/33.webp"
-},
-{
 "id": 34,
 "brand": "Bullpadel",
 "model": "Hack 04 2025",
@@ -344,13 +333,24 @@
 "img": "img/34.webp"
 },
 {
+"id": 33,
+"brand": "Siux",
+"model": "Diablo Pro 2026 Azul Royal",
+"player": "Tino Libaak",
+"type": "Potencia",
+"price": 365000,
+"customs": 60000,
+"ref": 0,
+"img": "img/33.webp"
+},
+{
 "id": 35,
 "brand": "Adidas",
 "model": "Cross It Light 3.5 2026",
 "player": "Marta Ortega",
 "type": "Ligera",
 "price": 330000,
-"customs": 52000,
+"customs": 53000,
 "ref": 0,
 "img": "img/35.webp"
 },
@@ -360,8 +360,8 @@
 "model": "Ionic Control 2026",
 "player": "",
 "type": "Control",
-"price": 290000,
-"customs": 44000,
+"price": 285000,
+"customs": 45000,
 "ref": 0,
 "img": "img/36.webp"
 },
@@ -372,7 +372,7 @@
 "player": "Delfi Brea",
 "type": "Potencia",
 "price": 330000,
-"customs": 53000,
+"customs": 54000,
 "ref": 0,
 "img": "img/37.webp"
 },
@@ -399,26 +399,26 @@
 "img": "img/39.webp"
 },
 {
-"id": 40,
-"brand": "Bullpadel",
-"model": "Xplo Comfort 2027",
-"player": "Martín Di Nenno",
-"type": "Potencia",
-"price": 365000,
-"customs": 63000,
-"ref": 0,
-"img": "img/40.webp"
-},
-{
 "id": 41,
 "brand": "Bullpadel",
 "model": "Vertex 05 2026",
 "player": "Juan Tello",
 "type": "Potencia",
 "price": 345000,
-"customs": 59000,
+"customs": 60000,
 "ref": 0,
 "img": "img/41.webp"
+},
+{
+"id": 40,
+"brand": "Bullpadel",
+"model": "Xplo Comfort 2027",
+"player": "Martín Di Nenno",
+"type": "Potencia",
+"price": 365000,
+"customs": 64000,
+"ref": 0,
+"img": "img/40.webp"
 },
 {
 "id": 42,
@@ -427,7 +427,7 @@
 "player": "Ale Galán",
 "type": "Potencia",
 "price": 365000,
-"customs": 63000,
+"customs": 64000,
 "ref": 0,
 "img": "img/42.webp"
 },
@@ -438,7 +438,7 @@
 "player": "Agustín Tapia",
 "type": "Potencia",
 "price": 360000,
-"customs": 62000,
+"customs": 63000,
 "ref": 0,
 "img": "img/43.webp"
 },
@@ -449,7 +449,7 @@
 "player": "",
 "type": "Control",
 "price": 360000,
-"customs": 62000,
+"customs": 63000,
 "ref": 0,
 "img": "img/44.webp"
 },
@@ -459,8 +459,8 @@
 "model": "AT10 Pro Cup Hard 2026",
 "player": "",
 "type": "Potencia",
-"price": 295000,
-"customs": 48000,
+"price": 290000,
+"customs": 49000,
 "ref": 0,
 "img": "img/45.webp"
 },
@@ -474,6 +474,17 @@
 "customs": 58000,
 "ref": 0,
 "img": "img/16.webp"
+},
+{
+"id": 49,
+"brand": "Adidas",
+"model": "Drive Negro 3.5 2026",
+"player": "",
+"type": "Potencia",
+"price": 190000,
+"customs": 28000,
+"ref": 0,
+"img": "img/49.webp"
 },
 {
 "id": 46,
@@ -493,7 +504,7 @@
 "player": "Agustín Tapia",
 "type": "Potencia",
 "price": 310000,
-"customs": 53000,
+"customs": 54000,
 "ref": 0,
 "img": "img/47.webp"
 },
@@ -509,24 +520,13 @@
 "img": "img/48.webp"
 },
 {
-"id": 49,
-"brand": "Adidas",
-"model": "Drive Negro 3.5 2026",
-"player": "",
-"type": "Potencia",
-"price": 190000,
-"customs": 27000,
-"ref": 0,
-"img": "img/49.webp"
-},
-{
 "id": 50,
 "brand": "Nox",
 "model": "AT10 Genius 18K Alum 2025",
 "player": "Agustín Tapia",
 "type": "Potencia",
 "price": 325000,
-"customs": 56000,
+"customs": 57000,
 "ref": 0,
 "img": "img/50.webp"
 },
@@ -537,20 +537,9 @@
 "player": "Ale Galán",
 "type": "Potencia",
 "price": 325000,
-"customs": 56000,
+"customs": 57000,
 "ref": 0,
 "img": "img/51.webp"
-},
-{
-"id": 52,
-"brand": "Bullpadel",
-"model": "Icon 2027",
-"player": "Juan Martín Díaz",
-"type": "Potencia",
-"price": 385000,
-"customs": 69000,
-"ref": 0,
-"img": "img/52.webp"
 },
 {
 "id": 10,
@@ -559,9 +548,20 @@
 "player": "",
 "type": "Potencia",
 "price": 295000,
-"customs": 50000,
+"customs": 51000,
 "ref": 0,
 "img": "img/10.webp"
+},
+{
+"id": 52,
+"brand": "Bullpadel",
+"model": "Icon 2027",
+"player": "Juan Martín Díaz",
+"type": "Potencia",
+"price": 385000,
+"customs": 70000,
+"ref": 0,
+"img": "img/52.webp"
 },
 {
 "id": 53,
@@ -570,7 +570,7 @@
 "player": "Fede Chingotto",
 "type": "Potencia",
 "price": 345000,
-"customs": 61000,
+"customs": 62000,
 "ref": 0,
 "img": "img/53.webp"
 },
@@ -580,10 +580,21 @@
 "model": "Neuron 2025",
 "player": "Fede Chingotto",
 "type": "Potencia",
-"price": 300000,
+"price": 295000,
 "customs": 52000,
 "ref": 0,
 "img": "img/54.webp"
+},
+{
+"id": 58,
+"brand": "Bullpadel",
+"model": "Ionic Control 2025",
+"player": "",
+"type": "Control",
+"price": 250000,
+"customs": 42000,
+"ref": 0,
+"img": "img/58.webp"
 },
 {
 "id": 55,
@@ -614,20 +625,9 @@
 "player": "Ale Galán",
 "type": "Potencia",
 "price": 385000,
-"customs": 70000,
+"customs": 71000,
 "ref": 0,
 "img": "img/57.webp"
-},
-{
-"id": 58,
-"brand": "Bullpadel",
-"model": "Ionic Control 2025",
-"player": "",
-"type": "Control",
-"price": 250000,
-"customs": 42000,
-"ref": 0,
-"img": "img/58.webp"
 },
 {
 "id": 59,
@@ -636,7 +636,7 @@
 "player": "Claudia Fernández",
 "type": "Potencia",
 "price": 385000,
-"customs": 71000,
+"customs": 72000,
 "ref": 0,
 "img": "img/59.webp"
 },
@@ -646,32 +646,10 @@
 "model": "Pearl 2027",
 "player": "Bea González",
 "type": "Potencia",
-"price": 390000,
-"customs": 73000,
+"price": 385000,
+"customs": 74000,
 "ref": 0,
 "img": "img/60.webp"
-},
-{
-"id": 61,
-"brand": "Bullpadel",
-"model": "Neuron 02 2027",
-"player": "Fede Chingotto",
-"type": "Potencia",
-"price": 430000,
-"customs": 82000,
-"ref": 0,
-"img": "img/61.webp"
-},
-{
-"id": 62,
-"brand": "Nox",
-"model": "VK10 Ventus 12K 2027",
-"player": "Aranzazu Osoro",
-"type": "Potencia",
-"price": 380000,
-"customs": 72000,
-"ref": 0,
-"img": "img/62.webp"
 },
 {
 "id": 63,
@@ -680,42 +658,20 @@
 "player": "Fede Chingotto",
 "type": "Potencia",
 "price": 310000,
-"customs": 57000,
+"customs": 58000,
 "ref": 0,
 "img": "img/63.webp"
 },
 {
-"id": 64,
+"id": 61,
 "brand": "Bullpadel",
-"model": "Hack 05 Hybrid 2027",
-"player": "Paquito Navarro",
+"model": "Neuron 02 2027",
+"player": "Fede Chingotto",
 "type": "Potencia",
-"price": 435000,
-"customs": 84000,
+"price": 430000,
+"customs": 83000,
 "ref": 0,
-"img": "img/64.webp"
-},
-{
-"id": 65,
-"brand": "Head",
-"model": "Coello Pro 2026",
-"player": "",
-"type": "Potencia",
-"price": 340000,
-"customs": 64000,
-"ref": 0,
-"img": "img/65.webp"
-},
-{
-"id": 66,
-"brand": "Bullpadel",
-"model": "Hack 05 Comfort 2027",
-"player": "Paquito Navarro",
-"type": "Potencia",
-"price": 360000,
-"customs": 68000,
-"ref": 0,
-"img": "img/66.webp"
+"img": "img/61.webp"
 }
 ]
 }
